@@ -3,7 +3,7 @@
 Portfólio pessoal com uma aranha 3D interativa em que cada pata é uma skill.
 Feito com HTML, CSS e JavaScript puro, sem bibliotecas nem build.
 
-**Online:** https://diazrma.github.io
+**Online:** https://diazrma.github.io/portfolio/
 
 ## Rodando localmente
 
