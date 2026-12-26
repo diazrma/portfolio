@@ -9,7 +9,7 @@
       content="Rodrigo Cardoso da Luz, desenvolvedor backend especializado em Magento 2 / Adobe Commerce e PHP: módulos, integrações, performance e extensões publicadas no Packagist."
     />
     <meta name="author" content="Rodrigo Cardoso da Luz" />
-    <meta name="theme-color" content="#040b15" />
+    <meta name="theme-color" content="#05070b" />
     <meta property="og:type" content="profile" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="Rodrigo Cardoso · Desenvolvedor Backend Magento 2 / Adobe Commerce" />
@@ -21,10 +21,7 @@
     <meta property="og:image" content="https://diazrma.github.io/portfolio/assets/profile.webp" />
     <link rel="canonical" href="https://diazrma.github.io/portfolio/" />
     <meta name="twitter:card" content="summary" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23040b15'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%237ef9d6'%3ERC%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2305070b'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Impact,Arial,sans-serif' font-style='italic' font-weight='800' font-size='32' fill='%23ffb52e'%3ERC%3C/text%3E%3C/svg%3E" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -39,362 +36,80 @@
         ]
       }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="fonts/barlow700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-orb orb-one" aria-hidden="true"></div>
-    <div class="bg-orb orb-two" aria-hidden="true"></div>
-
-    <header class="topbar">
-      <div class="topbar-inner">
-        <a class="brand-wrap" href="#sobre" aria-label="Rodrigo Cardoso, início">
-          <span class="brand-mark" aria-hidden="true">RC</span>
-          <span class="brand-name">Rodrigo Cardoso</span>
-        </a>
-
-        <nav class="menu" id="mainMenu" aria-label="Menu principal">
-          <a href="#sobre-mim">Sobre</a>
-          <a href="#habilidades">Skills</a>
-          <a href="#servicos">Serviços</a>
-          <a href="#processo">Processo</a>
-          <a href="#projetos">Projetos</a>
-        </nav>
-
-        <a class="nav-cta" href="#contato">Contato</a>
-
-        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir menu">
-          <span></span><span></span>
-        </button>
-      </div>
+    <a class="pular" href="#sobre">Pular para o conteúdo</a>
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <header>
+      <a class="marca" href="#inicio" data-ir>Rodrigo Cardoso</a>
+      <nav aria-label="Menu principal"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#skills">Skills</a><a href="#processo">Processo</a><a href="#projetos">Projetos</a><a href="#viagem">Viagem</a><a href="#contato">Contato</a></nav>
+      <button id="som" aria-pressed="true">Som ligado</button>
     </header>
+    <main>
+      <section id="inicio" class="cena hero" data-cena="0"><div class="tela">
+        <h1><span>Rodrigo</span><span>Cardoso</span></h1>
+        <p class="frase">Backend Magento que mantém a loja de pé enquanto ela cresce.</p>
+        <p>Desenvolvedor backend Magento 2 / Adobe Commerce e PHP: módulos sob medida, integrações e performance.</p>
+        <p class="acoes"><a class="bt" href="#projetos">Ver projetos</a><a class="bt fraco" href="#viagem">Viajar pela minha carreira</a></p>
+      </div></section>
 
-    <div class="page-shell">
-      <main id="conteudo">
-        <section class="hero" id="sobre">
-          <div class="hero-copy reveal">
-            <div class="hero-id">
-              <img class="hero-avatar" src="assets/profile.webp" alt="Foto de Rodrigo Cardoso" width="56" height="56" />
-              <div>
-                <strong>Rodrigo Cardoso</strong>
-                <p class="hero-social">
-                  <a href="https://www.linkedin.com/in/rodrigo-cardoso-da-luz-93795222a/" target="_blank" rel="noreferrer">LinkedIn</a>
-                  <span aria-hidden="true">·</span>
-                  <a href="https://github.com/diazrma" target="_blank" rel="noreferrer">GitHub</a>
-                </p>
-              </div>
-            </div>
-            <p class="eyebrow">Desenvolvedor Backend · Magento 2 / Adobe Commerce</p>
-            <h1>
-              Backend Magento que <span>mantém a loja de pé</span> enquanto ela cresce.
-            </h1>
-            <p class="description">
-              Módulos sob medida, integrações com ERP, pagamento e logística, e ajuste de performance
-              em lojas Magento 2 e Adobe Commerce. Também crio extensões e ferramentas para o time
-              que mantém essas lojas.
-            </p>
+      <section id="sobre" class="cena" data-cena="1"><div class="tela">
+        <div class="quem"><img src="assets/profile.webp" alt="Foto de Rodrigo Cardoso da Luz" width="76" height="76" /><p><strong>Rodrigo Cardoso da Luz</strong><br /><a href="https://www.linkedin.com/in/rodrigo-cardoso-da-luz-93795222a/" target="_blank" rel="noreferrer">LinkedIn</a> <a href="https://github.com/diazrma" target="_blank" rel="noreferrer">GitHub</a></p></div>
+        <h2>Do checkout à integração, código feito para durar</h2>
+        <p>Meu dia a dia é arquitetura de loja, integrações com sistemas externos e performance em Magento 2 e PHP, para o e-commerce continuar estável enquanto cresce.</p>
+        <p>Também construo ferramentas para quem trabalha com Magento: extensões no Packagist, um módulo que aponta más práticas, extensões de VS Code e um gravador de testes para o time de QA.</p>
+        <dl><div><dt>Experiência</dt><dd>6+ anos</dd></div><div><dt>Integrações entregues</dt><dd>30+</dd></div><div><dt>Repositórios públicos</dt><dd>89</dd></div></dl>
+      </div></section>
 
-            <div class="cta-row">
-              <a href="#projetos" class="primary-btn">Ver projetos</a>
-              <a href="#sobre-mim" class="secondary-btn">Sobre mim</a>
-            </div>
+      <section id="servicos" class="cena dir" data-cena="2"><div class="tela">
+        <h2>O que eu entrego</h2>
+        <dl class="lista"><div><dt>Magento sob medida</dt><dd>Módulos, customizações de checkout e regras de negócio construídas para durar e fáceis de manter.</dd></div>
+        <div><dt>Integrações</dt><dd>ERP, CRM, logística e pagamentos conversando com a loja de forma confiável, com filas e monitoramento.</dd></div>
+        <div><dt>Performance e infra</dt><dd>Cache com Redis, consultas otimizadas, ambientes Docker e deploys previsíveis em Linux.</dd></div></dl>
+      </div></section>
 
-            <aside class="info-card" id="skillCard" aria-live="polite">
-              <div class="info-head">
-                <p class="panel-kicker">Skill <span id="legIndex">01</span> / 08</p>
-                <span class="info-swatch"></span>
-              </div>
-              <h2 id="skillTitle">Magento</h2>
-              <p id="skillText">
-                Arquitetura de loja, módulos, fluxo de checkout, customizações e estabilidade de negócio.
-              </p>
-              <div class="skill-meter"><span id="skillBar"></span></div>
-              <div class="meter-row"><span>Nível</span><strong id="skillLevel">Especialista</strong></div>
-            </aside>
-          </div>
+      <section id="skills" class="cena" data-cena="3"><div class="tela">
+        <h2>O que faz tudo funcionar</h2>
+        <div class="skills" id="skills-lista"></div>
+        <div class="detalhe" aria-live="polite"><strong id="skN"></strong><span id="skL"></span><p id="skT"></p></div>
+      </div></section>
 
-          <div class="visual reveal" aria-label="Aranha de skills">
-            <div
-              class="spider-stage"
-              id="spiderStage"
-              tabindex="0"
-              aria-label="Aranha 3D: cada pata é uma skill. Arraste para girar, use as setas para trocar de pata."
-            >
-              <svg class="web-bg" id="webBg" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <section id="processo" class="cena dir" data-cena="4"><div class="tela">
+        <h2>Como eu trabalho</h2>
+        <ol class="lista passos"><li><strong>Diagnóstico</strong><p>Entendo o negócio, levanto gargalos e meço antes de mexer em qualquer linha.</p></li>
+        <li><strong>Arquitetura</strong><p>Desenho a solução pensando em manutenção, escala e no time que vai conviver com ela.</p></li>
+        <li><strong>Entrega</strong><p>Código versionado, revisado e publicado em etapas, sem sustos em produção.</p></li>
+        <li><strong>Acompanhamento</strong><p>Monitoro, ajusto e documento para a loja continuar estável depois do deploy.</p></li></ol>
+      </div></section>
 
-              <div class="spider-world" id="spiderWorld" aria-hidden="true">
-                <span class="marker" id="threadPivot"></span>
-                <div class="holo-floor"><span class="floor-shadow" id="floorShadow"></span></div>
-                <div class="rig" id="spiderRig">
-                  <div class="spider" id="spider"></div>
-                </div>
-              </div>
+      <section id="projetos" class="solido">
+        <h2>Projetos</h2>
+        <article class="obra"><img src="assets/work/card-scanner-checkout.webp" alt="Checkout do Magento com o botão Escanear cartão acima do número do cartão" loading="lazy" width="900" height="593" />
+          <div><h3>Magento 2 Card Scanner</h3>
+          <p>Adiciona o botão "Escanear cartão" no checkout. O cliente aponta a câmera e o número, a validade e o nome são preenchidos em qualquer método de pagamento que mostre os campos de cartão. A leitura roda no navegador e a imagem do cartão não sai do aparelho.</p>
+          <ul><li>OCR com Tesseract.js carregado só no primeiro clique</li><li>Número aceito só se passar no Luhn e se repetir em 2 quadros</li><li>Instalação via Composer: <code>kingofpanda/module-card-scanner</code></li></ul>
+          <p class="acoes"><a class="bt" href="https://github.com/diazrma/magento2-card-scanner" target="_blank" rel="noreferrer">Ver no GitHub</a><a class="bt fraco" href="https://packagist.org/packages/kingofpanda/module-card-scanner" target="_blank" rel="noreferrer">Packagist</a></p></div></article>
+        <article class="obra inv"><img class="alta" src="assets/work/panda-qa.webp" alt="Painel do Panda QA Recorder mostrando um teste de login que passou em 1,3 s" loading="lazy" width="400" height="793" />
+          <div><h3>Panda QA Recorder</h3>
+          <p>Extensão do Chrome que grava fluxos de teste no front (login, cadastro, checkout), guarda a lista de passos e repete quando precisar. Quando um teste falha, aponta o provável motivo com IA rodando no próprio navegador.</p>
+          <ul><li>Variáveis, repetição em lote e sessão limpa por execução</li><li>Captura erros de console e requisições que falharam</li><li>Diagnóstico de falha com TensorFlow.js, sem enviar dados para fora</li></ul>
+          <p class="acoes"><a class="bt" href="https://github.com/diazrma/panda-qa-recorder" target="_blank" rel="noreferrer">Ver no GitHub</a></p></div></article>
+        <a class="king" href="https://diazrma.github.io/kingofpanda/" target="_blank" rel="noreferrer"><img src="assets/work/kingofpanda.svg" alt="" width="64" height="64" /><span><strong>KingOfPanda</strong>Marca das minhas extensões Magento 2, publicadas no Packagist como <code>kingofpanda/*</code>.</span></a>
 
-              <svg class="spider-overlay" id="spiderOverlay" aria-hidden="true"></svg>
-              <div class="leg-labels" id="legLabels"></div>
+        <h3 class="sub">Ferramentas para devs Magento</h3>
+        <ul class="repos"><li><a href="https://github.com/diazrma/DevHelperCodeScanner" target="_blank" rel="noreferrer"><strong>DevHelperCodeScanner</strong><span>Comando CLI que varre o app/code e aponta más práticas: ObjectManager direto, instanciação com new e outros problemas comuns.</span><small>Módulo Magento 2, PHP</small></a></li>
+        <li><a href="https://github.com/diazrma/m2codereview" target="_blank" rel="noreferrer"><strong>m2codereview</strong><span>Análise de qualidade de código em projetos Magento 2 direto do editor.</span><small>Extensão VS Code</small></a></li>
+        <li><a href="https://github.com/diazrma/mcacheclean" target="_blank" rel="noreferrer"><strong>mcacheclean</strong><span>Limpa var/, generated/ e pub/static do Magento com um atalho de teclado.</span><small>Extensão VS Code</small></a></li>
+        <li><a href="https://github.com/diazrma/Imagecheck" target="_blank" rel="noreferrer"><strong>Imagecheck</strong><span>Mostra a resolução das imagens da página para otimizar carregamento e qualidade.</span><small>Extensão Chrome</small></a></li></ul>
+        <p><a href="https://github.com/diazrma?tab=repositories" target="_blank" rel="noreferrer">Ver todos os repositórios</a></p>
 
-              <div class="hud hud-tl">SKILL.SPIDER <span>// 08 patas</span></div>
-              <button class="pin-btn" id="pinBtn" type="button" aria-pressed="false">
-                <span class="pin-icon" aria-hidden="true"></span><span class="pin-text">Fixar aranha</span>
-              </button>
-              <div class="hud hud-br" id="hudReadout">MAGENTO · ESPECIALISTA</div>
-              <p class="stage-hint">Arraste para girar · passe o mouse nas patas</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="stats-strip reveal" aria-label="Estatísticas de destaque">
-          <ul class="stats">
-            <li><strong>6+</strong><span>Anos de experiência</span></li>
-            <li><strong>30+</strong><span>Integrações entregues</span></li>
-            <li><strong>89</strong><span>Repositórios públicos</span></li>
-          </ul>
-          <div class="ticker" aria-hidden="true">
-            <div class="ticker-track" id="tickerTrack"></div>
-          </div>
-        </section>
-
-        <section class="section about" id="sobre-mim">
-          <div class="about-photo reveal">
-            <img src="assets/profile.webp" alt="Rodrigo Cardoso da Luz" loading="lazy" width="460" height="460" />
-            <div class="about-photo-tag">
-              <strong>Rodrigo Cardoso da Luz</strong>
-              <span>Backend · Magento 2 · PHP</span>
-            </div>
-          </div>
-
-          <div class="about-copy reveal">
-            <p class="panel-kicker">Sobre mim</p>
-            <h3>Do checkout à integração, código feito para durar.</h3>
-            <p>
-              Sou desenvolvedor backend focado em Magento 2 e PHP. Meu dia a dia é arquitetura de
-              loja, integrações com sistemas externos e performance, para que o e-commerce continue
-              estável enquanto cresce.
-            </p>
-            <p>
-              Também construo ferramentas para quem trabalha com Magento: extensões publicadas no
-              Packagist, um módulo que aponta más práticas no código, extensões de VS Code e um
-              gravador de testes de front para o time de QA.
-            </p>
-            <ul class="about-facts">
-              <li><strong>2013</strong><span>no GitHub desde</span></li>
-              <li><strong>VS Code</strong><span>extensões para devs</span></li>
-              <li><strong>Packagist</strong><span>extensões publicadas</span></li>
-            </ul>
-            <div class="about-links">
-              <a class="primary-btn" href="https://www.linkedin.com/in/rodrigo-cardoso-da-luz-93795222a/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a class="secondary-btn" href="https://github.com/diazrma" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="habilidades">
-          <div class="section-head reveal">
-            <p class="panel-kicker">Skills</p>
-            <h3>Stack principal.</h3>
-            <p class="section-sub">As tecnologias que uso no dia a dia. Passe o mouse em uma delas para destacar a pata correspondente na aranha.</p>
-          </div>
-          <div class="skills-grid" id="skillsGrid"></div>
-        </section>
-
-        <section class="section" id="servicos">
-          <div class="section-head reveal">
-            <p class="panel-kicker">Serviços</p>
-            <h3>O que eu entrego.</h3>
-          </div>
-
-          <div class="services">
-            <article class="service-card reveal">
-              <span class="service-num">01</span>
-              <h4>Magento sob medida</h4>
-              <p>Módulos, customizações de checkout e regras de negócio construídas para durar e fáceis de manter.</p>
-            </article>
-            <article class="service-card reveal">
-              <span class="service-num">02</span>
-              <h4>Integrações</h4>
-              <p>ERP, CRM, logística e pagamentos conversando com a loja de forma confiável, com filas e monitoramento.</p>
-            </article>
-            <article class="service-card reveal">
-              <span class="service-num">03</span>
-              <h4>Performance &amp; infra</h4>
-              <p>Cache com Redis, consultas otimizadas, ambientes Docker e deploys previsíveis em Linux.</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" id="processo">
-          <div class="section-head reveal">
-            <p class="panel-kicker">Processo</p>
-            <h3>Como eu trabalho.</h3>
-          </div>
-
-          <ol class="process">
-            <li class="process-step reveal">
-              <span class="process-dot"></span>
-              <span class="process-num">01</span>
-              <h4>Diagnóstico</h4>
-              <p>Entendo o negócio, levanto gargalos e meço antes de mexer em qualquer linha.</p>
-            </li>
-            <li class="process-step reveal">
-              <span class="process-dot"></span>
-              <span class="process-num">02</span>
-              <h4>Arquitetura</h4>
-              <p>Desenho a solução pensando em manutenção, escala e no time que vai conviver com ela.</p>
-            </li>
-            <li class="process-step reveal">
-              <span class="process-dot"></span>
-              <span class="process-num">03</span>
-              <h4>Entrega</h4>
-              <p>Código versionado, revisado e publicado em etapas, sem sustos em produção.</p>
-            </li>
-            <li class="process-step reveal">
-              <span class="process-dot"></span>
-              <span class="process-num">04</span>
-              <h4>Acompanhamento</h4>
-              <p>Monitoro, ajusto e documento para a loja continuar estável depois do deploy.</p>
-            </li>
-          </ol>
-        </section>
-
-        <section class="section projects" id="projetos">
-          <div class="section-head reveal">
-            <p class="panel-kicker">Projetos</p>
-            <h3>Trabalho em destaque.</h3>
-            <p class="section-sub">Extensões e ferramentas que construí para lojas Magento e para o time que cuida delas.</p>
-          </div>
-
-          <article class="work-card reveal">
-            <div class="work-shot">
-              <img src="assets/work/card-scanner-checkout.webp" alt="Checkout do Magento com o botão Escanear cartão acima do número do cartão" loading="lazy" width="900" height="593" />
-            </div>
-            <div class="work-copy">
-              <span class="project-label">Extensão Magento 2 · Packagist</span>
-              <h4>Magento 2 Card Scanner</h4>
-              <p>
-                Adiciona o botão "Escanear cartão" no checkout. O cliente aponta a câmera e o número,
-                a validade e o nome são preenchidos em qualquer método de pagamento que mostre os campos
-                de cartão. A leitura roda no navegador e a imagem do cartão não sai do aparelho.
-              </p>
-              <ul class="work-points">
-                <li>OCR com Tesseract.js carregado só no primeiro clique</li>
-                <li>Número aceito só se passar no Luhn e se repetir em 2 quadros</li>
-                <li>Instalação via Composer: <code>kingofpanda/module-card-scanner</code></li>
-              </ul>
-              <ul class="project-tags">
-                <li>Magento 2</li><li>Checkout</li><li>JavaScript</li><li>OCR</li>
-              </ul>
-              <div class="work-links">
-                <a class="work-link primary" href="https://github.com/diazrma/magento2-card-scanner" target="_blank" rel="noreferrer">Ver no GitHub →</a>
-                <a class="work-link" href="https://packagist.org/packages/kingofpanda/module-card-scanner" target="_blank" rel="noreferrer">Packagist</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="work-card work-card--alt reveal">
-            <div class="work-shot work-shot--tall">
-              <img src="assets/work/panda-qa.webp" alt="Painel do Panda QA Recorder mostrando um teste de login que passou em 1,3 s" loading="lazy" width="400" height="793" />
-            </div>
-            <div class="work-copy">
-              <span class="project-label">Extensão Chrome · QA</span>
-              <h4>Panda QA Recorder</h4>
-              <p>
-                Grava fluxos de teste no front (login, cadastro, checkout), guarda a lista de passos e
-                repete quando precisar. Quando um teste falha, aponta o provável motivo com IA rodando
-                no próprio navegador.
-              </p>
-              <ul class="work-points">
-                <li>Variáveis, repetição em lote e sessão limpa por execução</li>
-                <li>Captura erros de console e requisições que falharam</li>
-                <li>Diagnóstico de falha com TensorFlow.js, sem enviar dados para fora</li>
-              </ul>
-              <ul class="project-tags">
-                <li>Chrome Extension</li><li>QA</li><li>TensorFlow.js</li>
-              </ul>
-              <div class="work-links">
-                <a class="work-link primary" href="https://github.com/diazrma/panda-qa-recorder" target="_blank" rel="noreferrer">Ver no GitHub →</a>
-              </div>
-            </div>
-          </article>
-
-          <a class="brand-strip reveal" href="https://diazrma.github.io/kingofpanda/" target="_blank" rel="noreferrer">
-            <img src="assets/work/kingofpanda.svg" alt="" width="52" height="52" />
-            <span>
-              <strong>KingOfPanda</strong>
-              <small>Marca das minhas extensões Magento 2, publicadas no Packagist como <code>kingofpanda/*</code>.</small>
-            </span>
-            <span class="next-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <div class="oss">
-            <div class="oss-head reveal">
-              <div>
-                <p class="panel-kicker">Open source</p>
-                <h4>Ferramentas para devs Magento.</h4>
-              </div>
-              <a class="secondary-btn" href="https://github.com/diazrma?tab=repositories" target="_blank" rel="noreferrer">Ver todos os repositórios →</a>
-            </div>
-            <div class="repo-grid">
-              <a class="repo-card reveal" href="https://github.com/diazrma/DevHelperCodeScanner" target="_blank" rel="noreferrer" style="--c:#8f8bff">
-                <span class="repo-top"><span class="repo-icon" aria-hidden="true">&lt;/&gt;</span><span class="repo-stars">★ 2</span></span>
-                <strong>DevHelperCodeScanner</strong>
-                <p>Módulo Magento 2 com comando CLI que varre o app/code e aponta más práticas: ObjectManager direto, instanciação com new e outros problemas comuns.</p>
-                <span class="repo-foot"><span class="repo-lang"><i></i>PHP</span><span>Magento 2 · CLI</span></span>
-              </a>
-              <a class="repo-card reveal" href="https://github.com/diazrma/m2codereview" target="_blank" rel="noreferrer" style="--c:#ffd24d">
-                <span class="repo-top"><span class="repo-icon" aria-hidden="true">&lt;/&gt;</span></span>
-                <strong>m2codereview</strong>
-                <p>Extensão para VS Code que roda análise de qualidade de código em projetos Magento 2 direto do editor.</p>
-                <span class="repo-foot"><span class="repo-lang"><i></i>JavaScript</span><span>VS Code · Magento 2</span></span>
-              </a>
-              <a class="repo-card reveal" href="https://github.com/diazrma/mcacheclean" target="_blank" rel="noreferrer" style="--c:#ffd24d">
-                <span class="repo-top"><span class="repo-icon" aria-hidden="true">&lt;/&gt;</span></span>
-                <strong>mcacheclean</strong>
-                <p>Extensão VS Code que limpa var/, generated/ e pub/static do Magento com um atalho de teclado.</p>
-                <span class="repo-foot"><span class="repo-lang"><i></i>JavaScript</span><span>VS Code · Produtividade</span></span>
-              </a>
-              <a class="repo-card reveal" href="https://github.com/diazrma/Imagecheck" target="_blank" rel="noreferrer" style="--c:#ffd24d">
-                <span class="repo-top"><span class="repo-icon" aria-hidden="true">&lt;/&gt;</span><span class="repo-stars">★ 3</span></span>
-                <strong>Imagecheck</strong>
-                <p>Extensão do Chrome que mostra a resolução das imagens da página para otimizar carregamento e qualidade.</p>
-                <span class="repo-foot"><span class="repo-lang"><i></i>JavaScript</span><span>Chrome · Performance</span></span>
-              </a>
-            </div>
-          </div>
-
-          <div class="side">
-            <div class="oss-head reveal">
-              <div>
-                <p class="panel-kicker">Projetos pessoais</p>
-                <h4>Fora do expediente.</h4>
-              </div>
-            </div>
-            <article class="mia reveal">
-              <div class="mia-head">
-                <img class="mia-logo" src="assets/miados/logo.webp" alt="Miados do Destino" loading="lazy" width="240" height="240" />
-                <div class="mia-copy">
-                  <span class="project-label">Projeto pessoal · Série feita com IA</span>
-                  <h4>Miados do Destino</h4>
-                  <p>
-                    Dorama sobre amor, família e os mistérios do destino, contado em parte pelos olhos da
-                    Naru, uma gata frajola. Faço roteiro, direção e toda a produção, com o elenco e as cenas
-                    gerados por IA.
-                  </p>
-                  <p class="mia-status"><span class="mia-dot" aria-hidden="true"></span>Temporada 1 · 6 episódios no ar · ep. 7 em produção</p>
-                </div>
-                <ul class="mia-how">
-                  <li><strong>Imagem e vídeo</strong><span>Cenas geradas a partir das fotos oficiais do elenco, para o rosto não mudar de um episódio para outro.</span></li>
-                  <li><strong>Vozes</strong><span>Falas em português geradas localmente com VoxCPM2, uma voz fixa por personagem.</span></li>
-                  <li><strong>Publicação</strong><span>Site próprio com os episódios e uma central para gerenciar temporada, elenco e conteúdo.</span></li>
-                </ul>
-              </div>
-              <ol class="ep-grid">
+        <h3 class="sub">Fora do expediente</h3>
+        <div class="mia"><img src="assets/miados/logo.webp" alt="Miados do Destino" loading="lazy" width="200" height="200" />
+          <div><h4>Miados do Destino</h4><p>Dorama feito com IA sobre amor, família e os mistérios do destino, contado em parte pelos olhos da Naru, uma gata frajola. Faço roteiro, direção e toda a produção: cenas geradas a partir das fotos oficiais do elenco, vozes em português geradas localmente e site próprio.</p>
+          <p class="acoes"><a class="bt" href="https://miados-do-destino.vercel.app" target="_blank" rel="noreferrer">Assistir no site</a><a class="bt fraco" href="https://www.youtube.com/@MiadosdoDestino" target="_blank" rel="noreferrer">YouTube</a><a class="bt fraco" href="https://www.instagram.com/miadosdodestino/" target="_blank" rel="noreferrer">Instagram</a></p></div></div>
+        <ol class="ep-grid">
                 <li>
                   <a class="ep" href="https://youtu.be/icUXswhFBAQ" target="_blank" rel="noreferrer">
                     <span class="ep-thumb"><img src="assets/miados/eps/ep1.webp" alt="" loading="lazy" width="640" height="360" /><span class="ep-num">Ep. 1</span></span>
@@ -438,61 +153,26 @@
                   </a>
                 </li>
               </ol>
-              <div class="work-links">
-                <a class="work-link primary" href="https://miados-do-destino.vercel.app" target="_blank" rel="noreferrer">Assistir no site →</a>
-                <a class="work-link" href="https://www.youtube.com/@MiadosdoDestino" target="_blank" rel="noreferrer">YouTube</a>
-                <a class="work-link" href="https://www.instagram.com/miadosdodestino/" target="_blank" rel="noreferrer">Instagram</a>
-              </div>
-            </article>
-            <div class="side-grid">
+        <ul class="repos dois"><li><a href="https://github.com/diazrma/Guerra-Cultural-Simulador-de-Narrativas" target="_blank" rel="noreferrer"><strong>Guerra Cultural</strong><span>Simulação em Canvas e JS puro de como narrativas competem pela mente de uma população.</span></a></li>
+        <li><a href="https://github.com/diazrma/mindspark" target="_blank" rel="noreferrer"><strong>MindSpark</strong><span>Brainstorm digital em que ideias viram bolas interativas que se conectam e recebem votos.</span></a></li></ul>
+      </section>
 
-              <a class="side-card reveal" href="https://github.com/diazrma/Guerra-Cultural-Simulador-de-Narrativas" target="_blank" rel="noreferrer">
-                <span class="side-body">
-                  <strong>Guerra Cultural</strong>
-                  <p>Simulação em Canvas e JS puro de como narrativas competem pela mente de uma população.</p>
-                  <span class="repo-foot"><span>Canvas · Simulação</span></span>
-                </span>
-              </a>
-              <a class="side-card reveal" href="https://github.com/diazrma/mindspark" target="_blank" rel="noreferrer">
-                <span class="side-body">
-                  <strong>MindSpark</strong>
-                  <p>Brainstorm digital em que ideias viram bolas interativas que se conectam e recebem votos.</p>
-                  <span class="repo-foot"><span>Canvas · Interativo</span></span>
-                </span>
-              </a>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="footer" id="contato">
-        <div class="contact-panel reveal">
-          <p class="panel-kicker">Contato</p>
-          <h3>Vamos conversar.</h3>
-          <p>Precisa de ajuda com uma loja Magento 2 ou Adobe Commerce, ou quer falar sobre uma vaga? Me chame no LinkedIn.</p>
-
-          <div class="contact-links">
-            <a class="contact-link" href="https://www.linkedin.com/in/rodrigo-cardoso-da-luz-93795222a/" target="_blank" rel="noreferrer">
-              <span class="contact-icon">in</span>
-              <span><strong>LinkedIn</strong><small>Rodrigo Cardoso da Luz</small></span>
-            </a>
-            <a class="contact-link" href="https://github.com/diazrma" target="_blank" rel="noreferrer">
-              <span class="contact-icon">&lt;/&gt;</span>
-              <span><strong>GitHub</strong><small>@diazrma</small></span>
-            </a>
-            <a class="contact-link" href="https://diazrma.github.io/kingofpanda/" target="_blank" rel="noreferrer">
-              <span class="contact-icon">K</span>
-              <span><strong>KingOfPanda</strong><small>Extensões Magento 2</small></span>
-            </a>
-          </div>
+      <section id="viagem" data-cena="5">
+        <div class="epoca" aria-live="polite"><strong id="epNome">Viaje pela minha carreira</strong><p id="epTxt">Cada data é real: o dia em que o projeto nasceu no GitHub.</p><a id="epLink" target="_blank" rel="noreferrer" hidden>Abrir projeto</a></div>
+        <div class="painel">
+          <div class="circuitos" id="circuitos"></div>
+          <div class="destinos"><div class="chips" id="chips"></div><p id="msg" role="status"></p></div>
+          <div class="pedal"><div class="vel"><div class="seg" id="mph">00</div><span>milhas por hora</span></div><button id="ir"><i id="barra"></i><b>Segure para acelerar</b></button></div>
         </div>
-        <div class="footer-bar">
-          <span>© <span id="year">2026</span> Rodrigo Cardoso da Luz · Feito com HTML, CSS e JavaScript puro</span>
-          <a href="#sobre">Voltar ao topo ↑</a>
-        </div>
-      </footer>
-    </div>
+      </section>
 
-    <script src="script.js"></script>
+      <section id="contato" class="cena" data-cena="6"><div class="tela">
+        <h2>Para onde vamos agora?</h2>
+        <p>Precisa de ajuda com uma loja Magento 2 ou Adobe Commerce, ou quer falar sobre uma vaga? Me chame no LinkedIn.</p>
+        <p class="acoes"><a class="bt" href="https://www.linkedin.com/in/rodrigo-cardoso-da-luz-93795222a/" target="_blank" rel="noreferrer">Conversar no LinkedIn</a><a class="bt fraco" href="https://github.com/diazrma" target="_blank" rel="noreferrer">GitHub</a></p>
+      </div></section>
+    </main>
+    <footer>© <span id="year">2026</span> Rodrigo Cardoso da Luz. Modelo 3D "DeLorean DMC-12" de <a href="https://sketchfab.com/3d-models/delorean-dmc-12-7001f739fe594314b5a3081163577139">JandroS</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), com peças adicionadas. Cenários: <a href="https://polyhaven.com">Poly Haven</a>. Homenagem de fã.</footer>
+    <script type="module" src="app.js"></script>
   </body>
 </html>

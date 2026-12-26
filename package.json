@@ -1,0 +1,1 @@
+{"name":"portfolio","private":true,"type":"module","authors":[{"name":"Rodrigo Cardoso"}],"dependencies":{"three":"0.188.0"},"devDependencies":{"esbuild":"*"}}

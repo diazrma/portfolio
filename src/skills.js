@@ -1,0 +1,7 @@
+/* fica separado do 3D: funciona mesmo se o WebGL falhar */
+const $ = id => document.getElementById(id);
+const SK = [['Magento', 'Especialista', 'Arquitetura de loja, módulos, fluxo de checkout, customizações e estabilidade de negócio.'], ['PHP', 'Especialista', 'Lógica de backend, processamento de regras, APIs e integrações de forma escalável.'], ['MySQL', 'Avançado', 'Modelagem, consultas e otimização de dados para manter a performance e a consistência.'], ['APIs', 'Avançado', 'Integração com sistemas externos, ERP, CRM, logística e automações de processo.'], ['Redis', 'Proficiente', 'Cache estratégico para reduzir tempo de resposta e melhorar a experiência do usuário.'], ['Docker', 'Proficiente', 'Ambientes consistentes para desenvolvimento, teste e deploy com menos riscos.'], ['Git', 'Avançado', 'Versionamento em equipe, rastreabilidade e organização de entregas e correções.'], ['Linux', 'Avançado', 'Administração de ambiente, processos, deploy e manutenção da infraestrutura.']];
+const skill = i => { $('skN').textContent = SK[i][0]; $('skL').textContent = SK[i][1]; $('skT').textContent = SK[i][2]; [...$('skills-lista').children].forEach((b, n) => b.setAttribute('aria-pressed', n === i)); };
+SK.forEach(([n], i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.onclick = b.onpointerenter = b.onfocus = () => skill(i); $('skills-lista').append(b); }); skill(0);
+$('year').textContent = new Date().getFullYear();
+
